@@ -1,0 +1,1 @@
+First release as its own project. Forever Categories used to come inside the Mailbox Forever and Bank-it Forever downloads; it is now a separate library that the CurseForge app installs for you. Nothing changes in game.
