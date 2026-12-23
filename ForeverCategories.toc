@@ -3,6 +3,7 @@
 ## Notes: Shared material lists and sorting for Mailbox Forever and Bank-it Forever. Required by both.
 ## Author: Sajuukan
 ## Version: 1.0.5
+## X-Curse-Project-ID: 1896527
 ## IconTexture: Interface\Icons\INV_Misc_Note_01
 ## X-Category: Library
 ## X-Credits: Developed with the help of Claude AI.
