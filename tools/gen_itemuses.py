@@ -10,7 +10,7 @@
 #       SkillLine.<build>.csv
 #       SkillLineAbility.<build>.csv
 #       SpellReagents.<build>.csv
-#   - items.csv from the wow-forever-kb site
+#   - items.csv from wow-forever-kb (https://github.com/gBlaku/wow-forever-kb)
 #
 # Usage:
 #   python3 gen_itemuses.py <csv folder> <build> <items.csv> <ItemUses.lua>

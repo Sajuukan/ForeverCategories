@@ -4,7 +4,8 @@
 --
 -- GENERATED: do not edit by hand. Built offline from the game's recipe
 -- tables (wago.tools SkillLine, SkillLineAbility, SpellReagents, build 1.60.1.71619)
--- and item data (wow-forever-kb items.csv). See UPKEEP.md, "Item uses".
+-- and item data (items.csv from https://github.com/gBlaku/wow-forever-kb).
+-- Rebuild with tools/gen_itemuses.py.
 --
 -- FC.ItemUses[itemID] = { tier, { [profession] = recipe count, ... } }
 --   tier: "B" base material, "F" refined material, "R" profession reagent
