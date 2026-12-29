@@ -22,7 +22,7 @@
 
 local addonName, ns = ...
 
-local MAJOR, MINOR = "ForeverCategories-1.0", 5
+local MAJOR, MINOR = "ForeverCategories-1.0", 6
 
 local FC, loadedMinor = LibStub:GetLibrary(MAJOR, true)
 
@@ -626,7 +626,7 @@ FC.ItemLists.WAYLAID = {
 -- Ignored (never mailed, not "unknown")
 -- ============================================================================
 --
--- Trade Goods no profession uses, or finished products. They resolve to
+-- Trade Goods no profession uses, finished products, and library books. They resolve to
 -- Never Mail, so they are never attached and stay off /mf unknown.
 --
 -- ============================================================================
@@ -657,6 +657,49 @@ FC.ItemLists.IGNORE = {
     [23055]  = true, -- Word of Thawing
     [211845] = true, -- Blackfathom Sharpening Stone
     [241652] = true, -- Discolored Beast Heart
+
+    -- Library books (turned in at a library; the game calls them Reagents)
+
+    [203754] = true, -- Archmage Antonidas: The Unabridged Autobiography
+    [203755] = true, -- Archmage Theocritus' Research Journal
+    [207972] = true, -- The Lessons of Ta'zo
+    [208185] = true, -- The Apothecary's Metaphysical Primer
+    [208800] = true, -- Baxtan: On Destructive Magics
+    [208860] = true, -- Rumi of Gnomeregan: The Collected Works
+    [209843] = true, -- Nar'thalas Almanac, Vol. 74
+    [209844] = true, -- The Dalaran Digest, Vol. 23
+    [209845] = true, -- Bewitchments and Glamours
+    [209846] = true, -- Secrets of the Dreamers
+    [209847] = true, -- Arcanic Systems Manual
+    [209848] = true, -- Goaz Scrolls
+    [209849] = true, -- Crimes Against Anatomy
+    [209850] = true, -- Runes of the Sorcerer-Kings
+    [209851] = true, -- Fury of the Land
+    [210177] = true, -- Ataeric: On Arcane Curiosities
+    [213165] = true, -- Basilisks: Should Petrification be Feared?
+    [215683] = true, -- Geomancy: The Stone-Cold Truth
+    [215815] = true, -- Defensive Magics 101
+    [215816] = true, -- A Web of Lies: Debunking Myths and Legends
+    [215817] = true, -- Demons and You
+    [215820] = true, -- Mummies: A Guide to the Unsavory Undead
+    [215822] = true, -- RwlRwlRwlRwl!
+    [215824] = true, -- A Luddite's Guide to Caring for Your Demonic Pet
+    [220345] = true, -- Sanguine Sorcery
+    [220346] = true, -- Legends of the Tidesages
+    [220347] = true, -- The Liminal and the Arcane
+    [220348] = true, -- Everyday Etiquette
+    [220349] = true, -- Stonewrought Design
+    [220350] = true, -- Venomous Journeys
+    [220352] = true, -- A Mind of Metal
+    [220353] = true, -- Conjurer's Codex
+    [228132] = true, -- Undead Potatoes
+    [228133] = true, -- Magma or Lava?
+    [228134] = true, -- Northern Kalimdor - A Comprehensive Guide
+    [228135] = true, -- A Study of the Light
+    [228136] = true, -- Ka-Boom!
+    [228138] = true, -- The Knight and the Lady
+    [228140] = true, -- Scourge: Undead Menace or Misunderstood?
+    [228141] = true, -- Necromancy 101
 }
 
 -- ############################################################################

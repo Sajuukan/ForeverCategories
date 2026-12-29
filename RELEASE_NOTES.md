@@ -1,1 +1,2 @@
-First release as its own project. Forever Categories used to come inside the Mailbox Forever and Bank-it Forever downloads; it is now a separate library that the CurseForge app installs for you. Nothing changes in game.
+- The 40 WoW Forever library books (Defensive Magics 101, Crimes Against Anatomy and the rest) are now set to never mail or bank, and no longer show up as unknown items in Mailbox Forever.
+- Material uses updated to the current game build: six new materials (Peculiar Fungus, Incendius' Fury, Scholomance Ritual Candle, Radiant Power Crystal, Smoldering Hide of the Beast, Hexxed Cloth) now go to their profession, and Torbernite and Marefoil are no longer treated as Engineering materials.

@@ -2,6 +2,18 @@
 
 Shared library for Mailbox Forever and Bank-it Forever. Version is `1.0.<MINOR>`.
 
+## 1.0.6-beta-2
+
+- **Item uses** rebuilt from the live build (1.60.1.71619):
+  - Six new materials: Peculiar Fungus (Alchemy), Incendius' Fury (Blacksmithing), Scholomance Ritual Candle (Enchanting), Radiant Power Crystal (Engineering), Smoldering Hide of the Beast (Leatherworking) and Hexxed Cloth (Tailoring).
+  - Torbernite and Marefoil are no longer Engineering materials; Torbernite now counts as an Enchanting material.
+  - 26 other items have updated recipe counts, with no change to where they sort.
+- The generator that builds `ItemUses.lua` is kept in `tools/` (not shipped).
+
+## 1.0.6-beta-1
+
+- **Library books:** the 40 WoW Forever library books (Defensive Magics 101, Crimes Against Anatomy and the rest) are now Ignored. The game labels them as reagents, so they showed up in `/mf unknown`; they are never mailed or banked.
+
 ## 1.0.5
 
 - **Item uses:** new `ItemUses.lua`, generated from the game's recipe tables (build 1.60.1.71139), lists 430 trade goods and reagents with their tier and the professions whose recipes use them. New calls: `GetItemTier`, `GetItemUses`, `GetItemMainProfession` (60% of recipes or more).

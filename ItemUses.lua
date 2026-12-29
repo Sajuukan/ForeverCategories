@@ -3,7 +3,7 @@
 -- ItemUses.lua
 --
 -- GENERATED: do not edit by hand. Built offline from the game's recipe
--- tables (wago.tools SkillLine, SkillLineAbility, SpellReagents, build 1.60.1.71139)
+-- tables (wago.tools SkillLine, SkillLineAbility, SpellReagents, build 1.60.1.71619)
 -- and item data (wow-forever-kb items.csv). See UPKEEP.md, "Item uses".
 --
 -- FC.ItemUses[itemID] = { tier, { [profession] = recipe count, ... } }
@@ -15,7 +15,7 @@
 
 local addonName, ns = ...
 
-local MAJOR, MINOR = "ForeverCategories-1.0", 5
+local MAJOR, MINOR = "ForeverCategories-1.0", 6
 
 local FC, loadedMinor = LibStub:GetLibrary(MAJOR, true)
 
@@ -61,7 +61,7 @@ FC.ItemUses = {
     [2450] = { "B", { ["Alchemy"] = 7, ["First Aid"] = 1 } }, -- Briarthorn
     [2452] = { "B", { ["Alchemy"] = 6, ["Cooking"] = 1, ["Enchanting"] = 1 } }, -- Swiftthistle
     [2453] = { "B", { ["Alchemy"] = 7, ["First Aid"] = 1 } }, -- Bruiseweed
-    [2589] = { "B", { ["Engineering"] = 6, ["Blacksmithing"] = 3, ["First Aid"] = 2, ["Tailoring"] = 1 } }, -- Linen Cloth
+    [2589] = { "B", { ["Engineering"] = 8, ["Blacksmithing"] = 3, ["First Aid"] = 2, ["Tailoring"] = 1 } }, -- Linen Cloth
     [2592] = { "B", { ["Engineering"] = 10, ["First Aid"] = 3, ["Tailoring"] = 1 } }, -- Wool Cloth
     [2604] = { "R", { ["Tailoring"] = 31 } }, -- Red Dye
     [2605] = { "R", { ["Tailoring"] = 10, ["Blacksmithing"] = 6, ["Leatherworking"] = 3 } }, -- Green Dye
@@ -70,7 +70,7 @@ FC.ItemUses = {
     [2674] = { "B", { ["Cooking"] = 1 } }, -- Crawler Meat
     [2675] = { "B", { ["Cooking"] = 2 } }, -- Crawler Claw
     [2677] = { "B", { ["Cooking"] = 2 } }, -- Boar Ribs
-    [2678] = { "R", { ["Cooking"] = 24, ["First Aid"] = 3 } }, -- Mild Spices
+    [2678] = { "R", { ["Cooking"] = 26, ["First Aid"] = 3 } }, -- Mild Spices
     [2692] = { "R", { ["Cooking"] = 29, ["First Aid"] = 4 } }, -- Hot Spices
     [2770] = { "B", { ["Mining"] = 1 } }, -- Copper Ore
     [2771] = { "B", { ["Mining"] = 1 } }, -- Tin Ore
@@ -211,8 +211,8 @@ FC.ItemUses = {
     [7079] = { "B", { ["Tailoring"] = 16, ["Blacksmithing"] = 8, ["Engineering"] = 2, ["Enchanting"] = 1, ["Leatherworking"] = 1 } }, -- Globe of Water
     [7080] = { "F", { ["Leatherworking"] = 25, ["Tailoring"] = 21, ["Blacksmithing"] = 11, ["Enchanting"] = 10, ["Alchemy"] = 3, ["Engineering"] = 2, ["First Aid"] = 1 } }, -- Essence of Water
     [7081] = { "B", { ["Blacksmithing"] = 2, ["Enchanting"] = 1 } }, -- Breath of Wind
-    [7082] = { "F", { ["Leatherworking"] = 10, ["Enchanting"] = 9, ["Blacksmithing"] = 6, ["Engineering"] = 4, ["Tailoring"] = 4, ["Alchemy"] = 2 } }, -- Essence of Air
-    [7191] = { "R", { ["Engineering"] = 8 } }, -- Fused Wiring
+    [7082] = { "F", { ["Leatherworking"] = 10, ["Enchanting"] = 9, ["Blacksmithing"] = 6, ["Tailoring"] = 4, ["Engineering"] = 3, ["Alchemy"] = 2 } }, -- Essence of Air
+    [7191] = { "R", { ["Engineering"] = 9 } }, -- Fused Wiring
     [7286] = { "R", { ["Leatherworking"] = 3 } }, -- Black Whelp Scale
     [7287] = { "R", { ["Leatherworking"] = 1 } }, -- Red Whelp Scale
     [7392] = { "R", { ["Leatherworking"] = 2, ["Enchanting"] = 1 } }, -- Green Whelp Scale
@@ -235,7 +235,7 @@ FC.ItemUses = {
     [8167] = { "R", { ["Leatherworking"] = 7 } }, -- Turtle Scale
     [8168] = { "R", { ["Leatherworking"] = 2, ["Blacksmithing"] = 1 } }, -- Jet Black Feather
     [8169] = { "B", { ["Leatherworking"] = 1 } }, -- Thick Hide
-    [8170] = { "F", { ["Leatherworking"] = 163, ["Blacksmithing"] = 21, ["Engineering"] = 14, ["Tailoring"] = 13, ["Enchanting"] = 1, ["First Aid"] = 1 } }, -- Rugged Leather
+    [8170] = { "F", { ["Leatherworking"] = 164, ["Blacksmithing"] = 21, ["Engineering"] = 14, ["Tailoring"] = 13, ["Enchanting"] = 1, ["First Aid"] = 1 } }, -- Rugged Leather
     [8171] = { "B", { ["Leatherworking"] = 1 } }, -- Rugged Hide
     [8172] = { "F", { ["Leatherworking"] = 45 } }, -- Cured Thick Hide
     [8343] = { "R", { ["Tailoring"] = 94, ["Leatherworking"] = 60, ["First Aid"] = 1 } }, -- Heavy Silken Thread
@@ -248,13 +248,13 @@ FC.ItemUses = {
     [8839] = { "B", { ["Alchemy"] = 9 } }, -- Blindweed
     [8845] = { "B", { ["Alchemy"] = 7 } }, -- Ghost Mushroom
     [8846] = { "B", { ["Alchemy"] = 14 } }, -- Gromsblood
-    [8925] = { "R", { ["Alchemy"] = 80, ["Enchanting"] = 3, ["First Aid"] = 2, ["Fishing"] = 1, ["Herbalism"] = 1 } }, -- Crystal Vial
+    [8925] = { "R", { ["Alchemy"] = 85, ["Enchanting"] = 3, ["First Aid"] = 2, ["Fishing"] = 1, ["Herbalism"] = 1 } }, -- Crystal Vial
     [8959] = { "B", { ["Cooking"] = 1 } }, -- Raw Spinefin Halibut
     [9060] = { "R", { ["Engineering"] = 6 } }, -- Inlaid Mithril Cylinder
     [9061] = { "R", { ["Engineering"] = 7, ["Cooking"] = 1 } }, -- Goblin Rocket Fuel
     [9210] = { "R", { ["Tailoring"] = 12 } }, -- Ghost Dye
     [9262] = { "B", { ["Alchemy"] = 2, ["Engineering"] = 1 } }, -- Black Vitriol
-    [10284] = { "R", { ["Cooking"] = 4 } }, -- Simple Flour
+    [10284] = { "R", { ["Cooking"] = 2 } }, -- Simple Flour
     [10285] = { "R", { ["Tailoring"] = 6, ["Engineering"] = 2 } }, -- Shadow Silk
     [10286] = { "B", { ["Tailoring"] = 3, ["Alchemy"] = 2, ["Engineering"] = 1 } }, -- Heart of the Wild
     [10290] = { "R", { ["Tailoring"] = 1 } }, -- Pink Dye
@@ -288,7 +288,7 @@ FC.ItemUses = {
     [11178] = { "B", { ["Enchanting"] = 19, ["Tailoring"] = 8 } }, -- Large Radiant Shard
     [11291] = { "R", { ["Enchanting"] = 17, ["Cooking"] = 1 } }, -- Star Wood
     [11370] = { "B", { ["Mining"] = 1 } }, -- Dark Iron Ore
-    [11371] = { "F", { ["Blacksmithing"] = 24, ["Engineering"] = 6 } }, -- Dark Iron Bar
+    [11371] = { "F", { ["Blacksmithing"] = 25, ["Engineering"] = 6 } }, -- Dark Iron Bar
     [11382] = { "B", { ["Blacksmithing"] = 6, ["Enchanting"] = 4 } }, -- Blood of the Mountain
     [12037] = { "B", { ["Cooking"] = 4 } }, -- Mystery Meat
     [12184] = { "B", { ["Cooking"] = 6 } }, -- Raptor Flesh
@@ -300,15 +300,15 @@ FC.ItemUses = {
     [12207] = { "B", { ["Cooking"] = 4 } }, -- Giant Egg
     [12208] = { "B", { ["Cooking"] = 1 } }, -- Tender Wolf Meat
     [12223] = { "B", { ["Cooking"] = 2 } }, -- Meaty Bat Wing
-    [12359] = { "F", { ["Blacksmithing"] = 113, ["Engineering"] = 16, ["Alchemy"] = 1, ["Enchanting"] = 1, ["Mining"] = 1 } }, -- Thorium Bar
-    [12360] = { "F", { ["Blacksmithing"] = 80, ["Engineering"] = 6, ["Mining"] = 1, ["Tailoring"] = 1 } }, -- Arcanite Bar
+    [12359] = { "F", { ["Blacksmithing"] = 113, ["Engineering"] = 17, ["Alchemy"] = 1, ["Enchanting"] = 1, ["Mining"] = 1 } }, -- Thorium Bar
+    [12360] = { "F", { ["Blacksmithing"] = 81, ["Engineering"] = 6, ["Mining"] = 1, ["Tailoring"] = 1 } }, -- Arcanite Bar
     [12361] = { "B", { ["Blacksmithing"] = 25, ["Engineering"] = 2, ["Enchanting"] = 1, ["Leatherworking"] = 1 } }, -- Blue Sapphire
     [12363] = { "B", { ["Alchemy"] = 1, ["Enchanting"] = 1, ["Engineering"] = 1 } }, -- Arcane Crystal
     [12364] = { "B", { ["Blacksmithing"] = 16, ["Leatherworking"] = 3, ["Engineering"] = 1, ["Tailoring"] = 1 } }, -- Huge Emerald
     [12365] = { "B", { ["Blacksmithing"] = 4, ["Engineering"] = 3, ["Mining"] = 1 } }, -- Dense Stone
     [12607] = { "R", { ["Leatherworking"] = 3 } }, -- Brilliant Chromatic Scale
     [12644] = { "R", { ["Blacksmithing"] = 23 } }, -- Dense Grinding Stone
-    [12655] = { "F", { ["Blacksmithing"] = 41, ["Engineering"] = 2, ["Mining"] = 1 } }, -- Enchanted Thorium Bar
+    [12655] = { "F", { ["Blacksmithing"] = 41, ["Engineering"] = 1, ["Mining"] = 1 } }, -- Enchanted Thorium Bar
     [12662] = { "R", { ["Blacksmithing"] = 5, ["Tailoring"] = 4 } }, -- Demonic Rune
     [12799] = { "B", { ["Blacksmithing"] = 16, ["Engineering"] = 3, ["Leatherworking"] = 1 } }, -- Large Opal
     [12800] = { "B", { ["Blacksmithing"] = 16, ["Engineering"] = 5, ["Tailoring"] = 2, ["Leatherworking"] = 1 } }, -- Azerothian Diamond
@@ -320,12 +320,12 @@ FC.ItemUses = {
     [12811] = { "R", { ["Leatherworking"] = 16, ["Blacksmithing"] = 10, ["Tailoring"] = 10, ["Enchanting"] = 8, ["Engineering"] = 1 } }, -- Righteous Orb
     [13422] = { "R", { ["Alchemy"] = 1 } }, -- Stonescale Eel
     [13423] = { "R", { ["Alchemy"] = 4, ["Leatherworking"] = 1 } }, -- Stonescale Oil
-    [13463] = { "B", { ["Alchemy"] = 24 } }, -- Dreamfoil
+    [13463] = { "B", { ["Alchemy"] = 25 } }, -- Dreamfoil
     [13464] = { "B", { ["Alchemy"] = 7, ["First Aid"] = 1 } }, -- Golden Sansam
     [13465] = { "B", { ["Alchemy"] = 11, ["Cooking"] = 1, ["Herbalism"] = 1 } }, -- Mountain Silversage
     [13466] = { "B", { ["Alchemy"] = 11 } }, -- Plaguebloom
     [13467] = { "B", { ["Alchemy"] = 7, ["Enchanting"] = 1, ["Engineering"] = 1 } }, -- Icecap
-    [13468] = { "B", { ["Alchemy"] = 7, ["Enchanting"] = 1, ["Tailoring"] = 1 } }, -- Black Lotus
+    [13468] = { "B", { ["Alchemy"] = 8, ["Enchanting"] = 1, ["Tailoring"] = 1 } }, -- Black Lotus
     [13754] = { "B", { ["Cooking"] = 1 } }, -- Raw Glossy Mightfish
     [13756] = { "B", { ["Cooking"] = 1 } }, -- Raw Summer Bass
     [13758] = { "B", { ["Cooking"] = 2 } }, -- Raw Redgill
@@ -335,15 +335,15 @@ FC.ItemUses = {
     [13889] = { "B", { ["Cooking"] = 1 } }, -- Raw Whitescale Salmon
     [13926] = { "B", { ["Tailoring"] = 14, ["Blacksmithing"] = 8, ["Enchanting"] = 2 } }, -- Golden Pearl
     [14047] = { "B", { ["Engineering"] = 16, ["Leatherworking"] = 7, ["First Aid"] = 4, ["Enchanting"] = 1, ["Herbalism"] = 1, ["Tailoring"] = 1 } }, -- Runecloth
-    [14048] = { "F", { ["Tailoring"] = 176, ["Leatherworking"] = 2, ["Fishing"] = 1 } }, -- Bolt of Runecloth
+    [14048] = { "F", { ["Tailoring"] = 177, ["Leatherworking"] = 2, ["Fishing"] = 1 } }, -- Bolt of Runecloth
     [14227] = { "R", { ["Tailoring"] = 53, ["Leatherworking"] = 21, ["Engineering"] = 2 } }, -- Ironweb Spider Silk
     [14256] = { "B", { ["Tailoring"] = 17, ["Leatherworking"] = 1 } }, -- Felcloth
     [14341] = { "R", { ["Leatherworking"] = 194, ["Tailoring"] = 117 } }, -- Rune Thread
-    [14342] = { "F", { ["Tailoring"] = 59, ["Leatherworking"] = 2 } }, -- Mooncloth
+    [14342] = { "F", { ["Tailoring"] = 60, ["Leatherworking"] = 2 } }, -- Mooncloth
     [14343] = { "B", { ["Enchanting"] = 9, ["Tailoring"] = 6 } }, -- Small Brilliant Shard
     [14344] = { "B", { ["Enchanting"] = 53, ["Tailoring"] = 6, ["Engineering"] = 1 } }, -- Large Brilliant Shard
     [14530] = { "R", { ["First Aid"] = 2 } }, -- Heavy Runecloth Bandage
-    [15407] = { "F", { ["Leatherworking"] = 137, ["Tailoring"] = 5, ["Enchanting"] = 1, ["Engineering"] = 1 } }, -- Cured Rugged Hide
+    [15407] = { "F", { ["Leatherworking"] = 138, ["Tailoring"] = 5, ["Enchanting"] = 1, ["Engineering"] = 1 } }, -- Cured Rugged Hide
     [15408] = { "R", { ["Leatherworking"] = 46 } }, -- Heavy Scorpid Scale
     [15409] = { "R", { ["Leatherworking"] = 1 } }, -- Refined Deeprock Salt
     [15410] = { "R", { ["Leatherworking"] = 2, ["Alchemy"] = 1 } }, -- Scale of Onyxia
@@ -356,12 +356,12 @@ FC.ItemUses = {
     [15420] = { "R", { ["Leatherworking"] = 5 } }, -- Ironfeather
     [15422] = { "R", { ["Leatherworking"] = 4 } }, -- Frostsaber Leather
     [15423] = { "R", { ["Leatherworking"] = 5 } }, -- Chimera Leather
-    [15992] = { "R", { ["Engineering"] = 17 } }, -- Dense Blasting Powder
-    [15994] = { "R", { ["Engineering"] = 22 } }, -- Thorium Widget
-    [16000] = { "R", { ["Engineering"] = 11 } }, -- Thorium Tube
-    [16006] = { "R", { ["Engineering"] = 15 } }, -- Delicate Arcanite Converter
+    [15992] = { "R", { ["Engineering"] = 18 } }, -- Dense Blasting Powder
+    [15994] = { "R", { ["Engineering"] = 23 } }, -- Thorium Widget
+    [16000] = { "R", { ["Engineering"] = 12 } }, -- Thorium Tube
+    [16006] = { "R", { ["Engineering"] = 16 } }, -- Delicate Arcanite Converter
     [16202] = { "B", { ["Enchanting"] = 9 } }, -- Lesser Eternal Essence
-    [16203] = { "B", { ["Enchanting"] = 44, ["Alchemy"] = 4, ["Engineering"] = 1, ["Tailoring"] = 1 } }, -- Greater Eternal Essence
+    [16203] = { "B", { ["Enchanting"] = 45, ["Alchemy"] = 4, ["Engineering"] = 1, ["Tailoring"] = 1 } }, -- Greater Eternal Essence
     [16204] = { "B", { ["Enchanting"] = 45, ["Engineering"] = 2 } }, -- Illusion Dust
     [16206] = { "R", { ["Enchanting"] = 1 } }, -- Arcanite Rod
     [16583] = { "R", { ["Engineering"] = 1 } }, -- Demonic Figurine
@@ -373,7 +373,7 @@ FC.ItemUses = {
     [17056] = { "R", { ["Engineering"] = 1 } }, -- Light Feather
     [17203] = { "B", { ["Blacksmithing"] = 2 } }, -- Sulfuron Ingot
     [18240] = { "R", { ["Leatherworking"] = 2, ["Tailoring"] = 2 } }, -- Ogre Tannin
-    [18256] = { "R", { ["Alchemy"] = 11, ["Enchanting"] = 3 } }, -- Imbued Vial
+    [18256] = { "R", { ["Alchemy"] = 6, ["Enchanting"] = 3 } }, -- Imbued Vial
     [18512] = { "R", { ["Leatherworking"] = 11, ["Enchanting"] = 1 } }, -- Larval Acid
     [18562] = { "B", { ["Mining"] = 1 } }, -- Elementium Ore
     [18567] = { "R", { ["Blacksmithing"] = 26, ["Mining"] = 1 } }, -- Elemental Flux
@@ -390,7 +390,7 @@ FC.ItemUses = {
     [20500] = { "R", { ["Leatherworking"] = 6 } }, -- Light Silithid Carapace
     [20501] = { "R", { ["Leatherworking"] = 6 } }, -- Heavy Silithid Carapace
     [20520] = { "R", { ["Blacksmithing"] = 4, ["Tailoring"] = 4 } }, -- Dark Rune
-    [20725] = { "B", { ["Enchanting"] = 48, ["Blacksmithing"] = 3, ["Engineering"] = 2 } }, -- Nexus Crystal
+    [20725] = { "B", { ["Enchanting"] = 49, ["Blacksmithing"] = 3, ["Engineering"] = 2 } }, -- Nexus Crystal
     [21024] = { "B", { ["Cooking"] = 1 } }, -- Chimaerok Tenderloin
     [21071] = { "B", { ["Cooking"] = 1 } }, -- Raw Sagefish
     [21153] = { "B", { ["Cooking"] = 1 } }, -- Raw Greater Sagefish
@@ -413,16 +413,16 @@ FC.ItemUses = {
     [247786] = { "R", { ["Enchanting"] = 3 } }, -- Mote of Magic
     [248815] = { "B", { ["Mining"] = 1 } }, -- Heavy Thorium Ore
     [248819] = { "B", { ["Enchanting"] = 2, ["Alchemy"] = 1 } }, -- Fel Crystal
-    [248820] = { "R", { ["Enchanting"] = 2, ["Blacksmithing"] = 1, ["Engineering"] = 1 } }, -- Torbernite
+    [248820] = { "R", { ["Enchanting"] = 2, ["Blacksmithing"] = 1 } }, -- Torbernite
     [248821] = { "B", { ["Alchemy"] = 2 } }, -- Demonsage
     [248822] = { "B", { ["Alchemy"] = 4, ["Enchanting"] = 2, ["Engineering"] = 2, ["Blacksmithing"] = 1 } }, -- Death Lotus
-    [248823] = { "B", { ["Alchemy"] = 2, ["Engineering"] = 1 } }, -- Marefoil
+    [248823] = { "B", { ["Alchemy"] = 2 } }, -- Marefoil
     [248824] = { "B", { ["Leatherworking"] = 8 } }, -- Fel Hide
     [248825] = { "B", { ["Leatherworking"] = 52 } }, -- Fel Leather
     [249274] = { "B", { ["Alchemy"] = 1, ["Enchanting"] = 1 } }, -- Stranglevine
     [249391] = { "B", { ["Tailoring"] = 9, ["Enchanting"] = 4, ["Alchemy"] = 1, ["Engineering"] = 1 } }, -- Pyrite
     [249399] = { "B", { ["Alchemy"] = 1, ["Enchanting"] = 1 } }, -- Frilled Lichen
-    [249409] = { "R", { ["Tailoring"] = 108, ["Enchanting"] = 12, ["Leatherworking"] = 9, ["Engineering"] = 2 } }, -- Cerulean Dye
+    [249409] = { "R", { ["Tailoring"] = 107, ["Enchanting"] = 12, ["Leatherworking"] = 9, ["Engineering"] = 2 } }, -- Cerulean Dye
     [249410] = { "R", { ["Blacksmithing"] = 30, ["Leatherworking"] = 9, ["Enchanting"] = 4, ["Engineering"] = 2 } }, -- Sulfuric Acid
     [249424] = { "B", { ["Alchemy"] = 1, ["Enchanting"] = 1 } }, -- Rosecap
     [249425] = { "B", { ["Enchanting"] = 1, ["Engineering"] = 1 } }, -- Bauxite
@@ -430,11 +430,11 @@ FC.ItemUses = {
     [249427] = { "B", { ["Leatherworking"] = 80, ["Blacksmithing"] = 30, ["Tailoring"] = 16 } }, -- Pristine Leather
     [249428] = { "B", { ["Leatherworking"] = 43, ["Tailoring"] = 2, ["Engineering"] = 1 } }, -- Pristine Hide
     [249429] = { "R", { ["Leatherworking"] = 12, ["Engineering"] = 2, ["Tailoring"] = 2 } }, -- Pristine Scale
-    [249430] = { "R", { ["Tailoring"] = 52, ["Enchanting"] = 12, ["Engineering"] = 1 } }, -- Magenta Dye
+    [249430] = { "R", { ["Tailoring"] = 51, ["Enchanting"] = 12, ["Engineering"] = 1 } }, -- Magenta Dye
     [249431] = { "R", { ["Tailoring"] = 9, ["Enchanting"] = 3, ["Engineering"] = 3 } }, -- Viridian Dye
     [249432] = { "R", { ["Blacksmithing"] = 25, ["Enchanting"] = 1, ["Engineering"] = 1 } }, -- Sandpaper
     [249726] = { "F", { ["Blacksmithing"] = 10, ["Engineering"] = 3, ["Enchanting"] = 1 } }, -- Azerothium Bar
-    [251290] = { "F", { ["Blacksmithing"] = 17, ["Engineering"] = 5 } }, -- Legionite Bar
+    [251290] = { "F", { ["Blacksmithing"] = 17, ["Engineering"] = 4 } }, -- Legionite Bar
     [251291] = { "F", { ["Blacksmithing"] = 37, ["Engineering"] = 4, ["Alchemy"] = 1 } }, -- Heavy Thorium Bar
     [251524] = { "R", { ["Cooking"] = 1 } }, -- Whimsyfin
     [255007] = { "R", { ["Engineering"] = 1 } }, -- Golem Isospring
@@ -448,6 +448,12 @@ FC.ItemUses = {
     [260808] = { "R", { ["Engineering"] = 1 } }, -- EZ-Thro Tru-Trigger
     [260813] = { "R", { ["Engineering"] = 5 } }, -- SAF-T Tube
     [260815] = { "R", { ["Engineering"] = 6 } }, -- EZ-Thro Shell
+    [266138] = { "R", { ["Alchemy"] = 1 } }, -- Peculiar Fungus
+    [266139] = { "R", { ["Blacksmithing"] = 1 } }, -- Incendius' Fury
+    [266140] = { "R", { ["Enchanting"] = 1 } }, -- Scholomance Ritual Candle
+    [266141] = { "R", { ["Engineering"] = 1 } }, -- Radiant Power Crystal
+    [266142] = { "R", { ["Leatherworking"] = 1 } }, -- Smoldering Hide of the Beast
+    [266143] = { "R", { ["Tailoring"] = 1 } }, -- Hexxed Cloth
     [272941] = { "B", { ["Cooking"] = 1 } }, -- Thick Logs
     [273125] = { "R", { ["Alchemy"] = 1 } }, -- Lich's Index Finger
     [273127] = { "R", { ["Blacksmithing"] = 1 } }, -- Golem Heart
@@ -457,5 +463,4 @@ FC.ItemUses = {
     [273131] = { "R", { ["Tailoring"] = 1 } }, -- Bottled Screams
     [273295] = { "B", { ["Fishing"] = 1 } }, -- Seasonal Fish Steaks
     [274030] = { "R", { ["Leatherworking"] = 42, ["Blacksmithing"] = 27, ["Tailoring"] = 21, ["Enchanting"] = 6, ["Engineering"] = 1 } }, -- Malleable Essence of Nature
-
 }

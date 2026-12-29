@@ -7,3 +7,4 @@ manual-changelog:
 ignore:
   - RELEASE_NOTES.md
   - README.md
+  - tools

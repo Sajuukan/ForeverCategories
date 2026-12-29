@@ -54,7 +54,7 @@
 
 local addonName, ns = ...
 
-local MAJOR, MINOR = "ForeverCategories-1.0", 5
+local MAJOR, MINOR = "ForeverCategories-1.0", 6
 
 local FC = LibStub:NewLibrary(MAJOR, MINOR)
 
